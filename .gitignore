@@ -1,0 +1,20 @@
+# Ignore other projects - only track STM32F042G6U6_dongle
+Pillducky_STM32F042/
+
+# Build outputs
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+
+# IDE files
+.vscode/
+.settings/
+*.pyc
+__pycache__/
+
+# Reference code (not our files)
+usb_stm32f042_GET_SET_FEATURE_DIR_SETUP_0/
